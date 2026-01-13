@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Du Học Đài Loan - EIM</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FF4F4F", // Vibrant Red/Coral from reference button
+                        "background-light": "#F8FAFC", // Slate 50
+                        "background-dark": "#0F172A", // Slate 900
+                        "secondary-light": "#EFF6FF", // Blue 50
+                        "secondary-dark": "#1E293B", // Slate 800
+                    },
+                    fontFamily: {
+                        display: ["Quicksand", "sans-serif"],
+                        body: ["Quicksand", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                        'xl': '1.5rem',
+                        '2xl': '2rem',
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .dotted-path {
+            background-image: linear-gradient(to right, #94a3b8 33%, rgba(255, 255, 255, 0) 0%);
+            background-position: bottom;
+            background-size: 15px 2px;
+            background-repeat: repeat-x;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-700 dark:text-slate-300 transition-colors duration-300">
+    <nav
+        class="fixed w-full z-50 top-0 left-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-primary flex items-center gap-2">
+                        <img src="./logo-eim.png" alt="EIM Logo" class="h-12 w-auto object-contain" />
+
+                    </span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-semibold transition"
+                        href="#about">Về Chúng Tôi</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-semibold transition"
+                        href="#programs">Chương Trình</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-semibold transition"
+                        href="#roadmap">Lộ Trình</a>
+                    <a class="bg-primary text-white px-6 py-2 rounded-full font-bold hover:opacity-90 transition shadow-lg shadow-red-200 dark:shadow-none"
+                        href="#contact">Liên Hệ</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="p-2 mr-2 text-slate-600 dark:text-slate-300"
+                        onclick="document.documentElement.classList.toggle('dark')">
+                        <span class="material-icons-round">dark_mode</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="relative pt-32 pb-20 overflow-hidden">
+        <div
+            class="absolute top-0 right-0 -mr-20 -mt-20 w-[600px] h-[600px] bg-blue-100 dark:bg-blue-900/20 rounded-full blur-3xl opacity-50 z-0">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 -ml-20 -mb-20 w-[500px] h-[500px] bg-pink-100 dark:bg-pink-900/20 rounded-full blur-3xl opacity-50 z-0">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-center lg:text-left">
+                    <div
+                        class="inline-block bg-white dark:bg-slate-800 px-4 py-2 rounded-full shadow-sm border border-slate-100 dark:border-slate-700">
+                        <span class="text-primary font-bold text-sm tracking-wide flex items-center gap-2">
+                            <img src="./taiwan-flag.png" alt="Taiwan Flag" class="h-4 w-auto inline-block" />
+                            DU HỌC ĐÀI LOAN 2026
+                        </span>
+                    </div>
+                    <h1 class="text-4xl lg:text-6xl font-bold text-slate-900 dark:text-white leading-tight">
+                        Du Học Đài Loan <br />
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Lộ
+                            Trình Rõ Ràng</span><br />
+                        Chi Phí Hợp Lý
+                    </h1>
+                    <p class="text-base text-slate-600 dark:text-slate-300 max-w-xl mx-auto lg:mx-0">
+                        Đồng hành trọn vẹn 1:1 từ chọn ngành – hồ sơ <br />du học – tư vấn học bổng – visa – đến hỗ trợ
+                        sau
+                        nhập học tại Đài Loan.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:transform hover:-translate-y-1 transition duration-300 shadow-xl shadow-red-200 dark:shadow-none flex items-center justify-center gap-2"
+                            href="#contact">
+                            <span class="material-icons-round">edit_calendar</span>
+                            NHẬN TƯ VẤN MIỄN PHÍ
+                        </a>
+                    </div>
+                    <div
+                        class="pt-4 flex items-center gap-4 justify-center lg:justify-start text-sm text-slate-500 dark:text-slate-400">
+                        <div class="flex -space-x-3">
+                            <img alt="Student 1"
+                                class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 object-cover"
+                                src="./student-1.jpg" />
+                            <img alt="Student 2"
+                                class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 object-cover"
+                                src="./student-2.jpg" />
+                            <img alt="Student 3"
+                                class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 object-cover"
+                                src="./student-3.jpg" />
+                        </div>
+                        <p>Hơn 1.000+ học sinh tin tưởng</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <svg class="absolute top-10 left-10 w-full h-full z-0 opacity-40 dark:opacity-20 pointer-events-none"
+                        fill="none" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50,350 Q100,50 350,50" stroke="#3b82f6" stroke-dasharray="10 10" stroke-width="2">
+                        </path>
+                    </svg>
+                    <div
+                        class="relative z-10 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-2xl transform rotate-2 hover:rotate-0 transition duration-500">
+                        <img alt="Sinh viên tốt nghiệp tại Đại học Quốc gia Đài Loan"
+                            class="rounded-xl w-full h-[400px] object-cover"
+                            src="./z7021314428634_e41bc66ae6ecf50e1c44cb4e20521226.jpg" />
+                        <div
+                            class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-700 p-4 rounded-xl shadow-lg flex items-center gap-3 max-w-xs">
+                            <div
+                                class="bg-green-100 dark:bg-green-900/30 p-2 rounded-lg text-green-600 dark:text-green-400">
+                                <span class="material-icons-round">verified</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 dark:text-slate-400">Tỷ lệ đậu Visa</p>
+                                <p class="text-lg font-bold text-slate-900 dark:text-white">98% Lần đầu</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-16 bg-white dark:bg-slate-800" id="about">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">THÀNH TỰU &amp; CON SỐ BIẾT NÓI</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="bg-white dark:bg-slate-700 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 dark:border-slate-600">
+                    <div class="h-40 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-blue-500/10 mix-blend-overlay"></div>
+                        <img alt="Students participating in a traditional Taiwanese tea ceremony"
+                            class="w-full h-full object-cover transform hover:scale-110 transition duration-500"
+                            src="./Gemini_Generated_Image_b39gj4b39gj4b39g-1.png" />
+                    </div>
+                    <div class="p-6 text-center relative">
+                        <div
+                            class="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-white dark:bg-slate-700 p-1.5 rounded-full shadow-md">
+                            <div
+                                class="w-16 h-16 bg-blue-50 dark:bg-slate-800 rounded-full flex items-center justify-center text-blue-600 font-bold text-2xl border-4 border-white dark:border-slate-700">
+                                1K+</div>
+                        </div>
+                        <div class="mt-8">
+                            <p class="font-bold text-lg text-slate-900 dark:text-white mb-1">Học sinh thành công</p>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Đã tư vấn và kết nối du học<br />
+                                thành công
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-white dark:bg-slate-700 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 dark:border-slate-600">
+                    <div class="h-40 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-green-500/10 mix-blend-overlay"></div>
+                        <img alt="Happy student holding Taiwan visa in front of Taipei 101"
+                            class="w-full h-full object-cover transform hover:scale-110 transition duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCekdhhUBRHh9CYMbRC1gutNcxfdd0c-wx99fjrVuwsFdIhlj6qi16nv03ZtAKMfi2usdvSgA6uxRwMZ7dfoNNj-Pgy_MchcPr-RrUo5Lv2Cur2hfDMnbVEJYawrjFcUPIjWNpJku9uE3zjlZy_udXLBKE_PWAFnmLbXUb7RQB9bj-q_o78Lq31pcW7MEgZnNc8UHS_Ku4Ct9K6HtIumiBGLxN-0BHCgYOb1vm4ffCT4tEHjP1rNCnA73L2hbqXEqDmrpaB6t2NSwq" />
+                    </div>
+                    <div class="p-6 text-center relative">
+                        <div
+                            class="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-white dark:bg-slate-700 p-1.5 rounded-full shadow-md">
+                            <div
+                                class="w-16 h-16 bg-green-50 dark:bg-slate-800 rounded-full flex items-center justify-center text-green-600 font-bold text-2xl border-4 border-white dark:border-slate-700">
+                                98%</div>
+                        </div>
+                        <div class="mt-8">
+                            <p class="font-bold text-lg text-slate-900 dark:text-white mb-1">Tỷ lệ đậu Visa</p>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Đậu visa ngay lần nộp <br />hồ sơ đầu
+                                tiên
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-white dark:bg-slate-700 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 dark:border-slate-600">
+                    <div class="h-40 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-purple-500/10 mix-blend-overlay"></div>
+                        <img alt="Montage of unique Taiwanese university architectural details, modern and traditional"
+                            class="w-full h-full object-cover transform hover:scale-110 transition duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhFObcfBZcoS6N4ZjTkylpKFNIM7f0bHJquYX9q0-Y7sJcojGLKDp2HB8pjWEgVMtJrf-wI88rKtLeblS-zp7oSS1zhJYBN4wsZE60tDFkQ2sBZUn9JXaCmcYbu6JXxDm-ihtxJdpDA2Rp3wcq8FAs1NsLUQPJ6Wl6FEsGEFu-ge2VOWg5NibNMqRZaDPXOg5Rj6cJT8J6iqyRmM9ya0NzTBzX3EEiH-ZMH74QBfpXYOTg2bAdq_3tPBl-e4JPWUG6Rf05lMdELndO" />
+                    </div>
+                    <div class="p-6 text-center relative">
+                        <div
+                            class="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-white dark:bg-slate-700 p-1.5 rounded-full shadow-md">
+                            <div
+                                class="w-16 h-16 bg-purple-50 dark:bg-slate-800 rounded-full flex items-center justify-center text-purple-600 font-bold text-2xl border-4 border-white dark:border-slate-700">
+                                100+</div>
+                        </div>
+                        <div class="mt-8">
+                            <p class="font-bold text-lg text-slate-900 dark:text-white mb-1">Đối tác quốc tế</p>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Trường đại học và tổ chức giáo dục uy
+                                tín</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-white dark:bg-slate-700 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 dark:border-slate-600">
+                    <div class="h-40 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-orange-500/10 mix-blend-overlay"></div>
+                        <img alt="Students participating in a cultural internship, learning traditional crafts"
+                            class="w-full h-full object-cover transform hover:scale-110 transition duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmEBr6aH52RKKuk5HFgL6IxEYEYpzjp9sdLh66JGjzivtRdACECa91fYsnWkWY52X-jVaU6eGJCo3AYZ6FuHZ6LMqUCXuiuYqRy4ekR0gRE2WU2-vTlD_QZa0ww3FKghQ4kSyRKzcqsk_Btuy2koE9L61wQhdYxYiuKxhXgG3dTlR54QvZKOsU-0sJ9jGfQ5o5vRlt7txAC40_8kvK8FwUED1D9i6WigxJbPtr63o9GKx7H3AxcGLceAaqtDm8O1hW_nBtFnUnJGzv" />
+                    </div>
+                    <div class="p-6 text-center relative">
+                        <div
+                            class="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-white dark:bg-slate-700 p-1.5 rounded-full shadow-md">
+                            <div
+                                class="w-16 h-16 bg-orange-50 dark:bg-slate-800 rounded-full flex items-center justify-center text-orange-600 font-bold text-2xl border-4 border-white dark:border-slate-700">
+                                100%</div>
+                        </div>
+                        <div class="mt-8">
+                            <p class="font-bold text-lg text-slate-900 dark:text-white mb-1">Định hướng nghề</p>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Được định hướng việc làm trước khi nộp
+                                hồ sơ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-background-light dark:bg-background-dark relative overflow-hidden">
+        <div class="absolute top-1/2 left-0 w-full h-full pointer-events-none opacity-5 dark:opacity-0">
+            <svg class="w-full h-full text-slate-400 fill-current" preserveAspectRatio="none" viewBox="0 0 100 100">
+                <path d="M0 100 C 20 0 50 0 100 100 Z"></path>
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center text-slate-900 dark:text-white mb-16">
+                Tại sao Đài Loan là lựa chọn <br /> <span class="text-primary">SÁNG SUỐT</span> hơn các điểm đến khác?
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group relative h-96 rounded-2xl overflow-hidden shadow-lg cursor-pointer">
+                    <img alt="Students participating in a lively night market, enjoying local food"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="./Gemini_Generated_Image_oc9trroc9trroc9t.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 text-white translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-icons-round text-primary text-3xl">savings</span>
+                            <h3 class="text-xl font-bold leading-tight">Học Phí &amp; Học Bổng Tốt</h3>
+                        </div>
+                        <p class="text-sm text-slate-200 leading-relaxed opacity-90 group-hover:opacity-100">
+                            Học phí chỉ bằng 1/10 Mỹ, Úc. Hàng nghìn suất học bổng cho sinh viên quốc tế mỗi năm.
+                        </p>
+                    </div>
+                </div>
+                <div class="group relative h-96 rounded-2xl overflow-hidden shadow-lg cursor-pointer">
+                    <img alt="Students engaged in an interactive Mandarin language class in Taiwan"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTbp1tp5anmMtb_7RzseXNwBMfVbj1h68XvaFr2KyJjmJwgtxpwGDhWaszfi9iuQQGeMab_IgA1dp_5ttP8ziewiX7ItEWzfHP_aQBqsRnhRyWz47iF8dhykzPQOi2gl42vc331pDWevF7OXvoGLOVLmX6AN2peNgrOziodO9X6U36QIdoWnU6CQytzKOhic5gdCSXOixf-Zbxg91gto_ohMsLI_WLWwvJgp1LoEDsfdRPuDOKVtCJUVi0GytoMeGgLcpxiB9n7G2i" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 text-white translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-icons-round text-blue-400 text-3xl">school</span>
+                            <h3 class="text-xl font-bold leading-tight">Giáo Dục Đẳng Cấp</h3>
+                        </div>
+                        <p class="text-sm text-slate-200 leading-relaxed opacity-90 group-hover:opacity-100">
+                            Nhiều trường top 100 thế giới. Trang thiết bị hiện đại, giảng dạy song ngữ Anh/Trung.
+                        </p>
+                    </div>
+                </div>
+                <div class="group relative h-96 rounded-2xl overflow-hidden shadow-lg cursor-pointer">
+                    <img alt="Serene sunset at Sun Moon Lake Taiwan representing ideal safe environment"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="./Screenshot_9.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 text-white translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-icons-round text-green-400 text-3xl">nature_people</span>
+                            <h3 class="text-xl font-bold leading-tight">Môi Trường Lý Tưởng</h3>
+                        </div>
+                        <p class="text-sm text-slate-200 leading-relaxed opacity-90 group-hover:opacity-100">
+                            An toàn top đầu Châu Á. Văn hóa tương đồng, ẩm thực phong phú, dễ dàng hòa nhập.
+                        </p>
+                    </div>
+                </div>
+                <div class="group relative h-96 rounded-2xl overflow-hidden shadow-lg cursor-pointer">
+                    <img alt="Professional engineers working in high-tech manufacturing facility in Taiwan"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="./Screenshot_8.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 text-white translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-icons-round text-purple-400 text-3xl">work</span>
+                            <h3 class="text-xl font-bold leading-tight">Cơ Hội Việc Làm</h3>
+                        </div>
+                        <p class="text-sm text-slate-200 leading-relaxed opacity-90 group-hover:opacity-100">
+                            Ở lại làm việc 1-2 năm sau tốt nghiệp. Nhu cầu nhân lực cao trong ngành công nghệ &amp; dịch
+                            vụ.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-white dark:bg-slate-900" id="programs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 dark:text-white mb-12">
+                CÁC CHƯƠNG TRÌNH DU HỌC PHỔ BIẾN
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="group relative h-[500px] rounded-3xl overflow-hidden shadow-2xl">
+                    <div class="absolute inset-0">
+                        <img alt="Students studying together in a modern, sunlit university library in Taiwan"
+                            class="w-full h-full object-cover transition duration-700 group-hover:scale-105 filter brightness-[0.85]"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD69zWVFDXUnUxRbpTpu6DitENIN9qfrnjJq0fMqYwFwhTAawq67CzZ8QU5_ipRpGqr74YfKiSf1hNxhpz4y5n0PWgFI6XXoC6wwu1oIo1yt_u6Au36_FARFD3_5ZKNGzJSvahRFYewBSkVo_4TuGAehpbttICppQDNWBjlFlUKuNUkWn9GATrHWhvXNbB-VSANKphPSLdd6pVGUfe39A_UbeQfMB5STcu0v7WX2Yr7-Uh1UoBQLUvKoskM4HrbOI6kIrtFgtjwxzSg" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent">
+                        </div>
+                    </div>
+                    <div class="relative h-full flex flex-col justify-end p-8 md:p-10 z-10">
+                        <div
+                            class="inline-block self-start px-4 py-1 bg-primary text-white rounded-full text-sm font-bold mb-4 shadow-lg">
+                            Hot Nhất 2026
+                        </div>
+                        <h3 class="text-3xl font-bold text-white mb-2">Chương trình Du học 1 + 4</h3>
+                        <p class="text-base font-medium text-slate-300 mb-6">(Học tiếng 1 năm + Đại học 4 năm)</p>
+                        <div class="space-y-4 mb-6 bg-black/30 backdrop-blur-sm p-6 rounded-2xl border border-white/10">
+                            <div class="flex items-start gap-3">
+                                <span class="material-icons-round text-green-400 mt-0.5">check_circle</span>
+                                <span class="text-slate-100">Lộ trình an toàn – tiết kiệm chi phí</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-icons-round text-green-400 mt-0.5">check_circle</span>
+                                <span class="text-slate-100">Rèn tiếng vững chắc, vào thẳng chuyên ngành</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-icons-round text-green-400 mt-0.5">check_circle</span>
+                                <span class="text-slate-100">Phù hợp học sinh chưa biết tiếng Trung</span>
+                            </div>
+                        </div>
+                        <a class="inline-flex items-center gap-2 font-bold text-white hover:text-primary transition-colors"
+                            href="#contact">
+                            Đăng ký tư vấn ngay <span class="material-icons-round">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="group relative h-[500px] rounded-3xl overflow-hidden shadow-2xl">
+                    <div class="absolute inset-0">
+                        <img alt="Student working part-time in a modern cafe in Taipei, serving customers"
+                            class="w-full h-full object-cover transition duration-700 group-hover:scale-105 filter brightness-[0.85]"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBckWX567lAMWeo0hCUrh0BhRO3itnlAP9m3ne7DRSBnDO4cTZpxPcUgyHiMKSwq21v2VtJa7fjgvhMPo3ZJjjXNKiww2U4KTx3ZLefu1d0ISgJ_iPWSVu_t3FTe4oGM4cm1TiX7ffR2kQPx35xn_H3rQutYroRvYSb3munyU7YWqP5P17Gp-967_dV2S5kPT9NsowihIdH7SMotjTu4N35WHEI-zealp2hbfdm1vv6fPVp2QlBply4vl_C3zBxKaxwsuzeVlDacYXS" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent">
+                        </div>
+                    </div>
+                    <div class="relative h-full flex flex-col justify-end p-8 md:p-10 z-10">
+                        <div
+                            class="inline-block self-start px-4 py-1 bg-blue-600 text-white rounded-full text-sm font-bold mb-4 shadow-lg">
+                            Thực tế &amp; Thu nhập
+                        </div>
+                        <h3 class="text-3xl font-bold text-white mb-2">Hệ Vừa Học Vừa Làm</h3>
+                        <p class="text-base font-medium text-slate-300 mb-6">(Thực tập hưởng lương doanh nghiệp)</p>
+                        <div class="space-y-4 mb-6 bg-black/30 backdrop-blur-sm p-6 rounded-2xl border border-white/10">
+                            <div class="flex items-start gap-3">
+                                <span class="material-icons-round text-green-400 mt-0.5">check_circle</span>
+                                <span class="text-slate-100">Tự chủ một phần chi phí sinh hoạt</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-icons-round text-green-400 mt-0.5">check_circle</span>
+                                <span class="text-slate-100">Việc làm hợp pháp, phù hợp lịch học</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-icons-round text-green-400 mt-0.5">check_circle</span>
+                                <span class="text-slate-100">Tích lũy kinh nghiệm thực tế sớm</span>
+                            </div>
+                        </div>
+                        <a class="inline-flex items-center gap-2 font-bold text-white hover:text-blue-400 transition-colors"
+                            href="#contact">
+                            Đăng ký tư vấn ngay <span class="material-icons-round">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a class="inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-bold rounded-full text-white bg-primary hover:bg-opacity-90 shadow-xl shadow-red-200 dark:shadow-none transition transform hover:-translate-y-1"
+                    href="#contact">
+                    TÔI MUỐN ĐƯỢC TƯ VẤN NGAY!
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-secondary-light dark:bg-slate-800" id="roadmap">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 dark:text-white mb-16">
+                LỘ TRÌNH DU HỌC
+            </h2>
+            <div class="relative">
+                <div
+                    class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-slate-300 dark:bg-slate-600 hidden md:block">
+                </div>
+                <div class="space-y-12">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between relative">
+                        <div
+                            class="md:w-5/12 text-center md:text-right p-6 bg-white dark:bg-slate-700 rounded-xl shadow-md border-b-4 border-blue-500 hover:shadow-xl transition-shadow duration-300">
+                            <h4 class="text-xl font-bold text-blue-600 dark:text-blue-400">Bước 1</h4>
+                            <p class="font-semibold text-slate-800 dark:text-white text-lg">Tư Vấn Định Hướng</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Tư vấn miễn phí về ngành học,
+                                trường học phù hợp với năng lực và định hướng nghề nghiệp.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-blue-500 rounded-full border-4 border-white dark:border-slate-800 z-10 flex items-center justify-center text-white font-bold my-4 md:my-0 shadow-lg">
+                            1</div>
+                        <div class="md:w-5/12 text-left md:pl-8 opacity-50 hidden md:block">
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flex flex-col md:flex-row-reverse items-center justify-between relative">
+                        <div
+                            class="md:w-5/12 text-center md:text-left p-6 bg-white dark:bg-slate-700 rounded-xl shadow-md border-b-4 border-purple-500 hover:shadow-xl transition-shadow duration-300">
+                            <h4 class="text-xl font-bold text-purple-600 dark:text-purple-400">Bước 2</h4>
+                            <p class="font-semibold text-slate-800 dark:text-white text-lg">Đào Tạo Ngoại Ngữ Và Kĩ Năng
+                            </p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Học tiếng Trung hoặc tiếng Anh
+                                cùng kỹ năng sống cần thiết trước khi du học.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-purple-500 rounded-full border-4 border-white dark:border-slate-800 z-10 flex items-center justify-center text-white font-bold my-4 md:my-0 shadow-lg">
+                            2</div>
+                        <div class="md:w-5/12 text-right md:pr-8 opacity-50 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between relative">
+                        <div
+                            class="md:w-5/12 text-center md:text-right p-6 bg-white dark:bg-slate-700 rounded-xl shadow-md border-b-4 border-orange-500 hover:shadow-xl transition-shadow duration-300">
+                            <h4 class="text-xl font-bold text-orange-600 dark:text-orange-400">Bước 3</h4>
+                            <p class="font-semibold text-slate-800 dark:text-white text-lg">Lựa Chọn Trường & Ngành Học
+                            </p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Chọn trường và ngành học phù hợp
+                                với năng lực, sở thích và mục tiêu nghề nghiệp.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-orange-500 rounded-full border-4 border-white dark:border-slate-800 z-10 flex items-center justify-center text-white font-bold my-4 md:my-0 shadow-lg">
+                            3</div>
+                        <div class="md:w-5/12 text-left md:pl-8 opacity-50 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex flex-col md:flex-row-reverse items-center justify-between relative">
+                        <div
+                            class="md:w-5/12 text-center md:text-left p-6 bg-white dark:bg-slate-700 rounded-xl shadow-md border-b-4 border-green-500 hover:shadow-xl transition-shadow duration-300">
+                            <h4 class="text-xl font-bold text-green-600 dark:text-green-400">Bước 4</h4>
+                            <p class="font-semibold text-slate-800 dark:text-white text-lg">Hoàn Thiện Hồ Sơ Xin Trường
+                            </p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Chuẩn bị và hoàn thiện hồ sơ xin
+                                học, bao gồm các giấy tờ cần thiết và thư giới thiệu.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-green-500 rounded-full border-4 border-white dark:border-slate-800 z-10 flex items-center justify-center text-white font-bold my-4 md:my-0 shadow-lg">
+                            4</div>
+                        <div class="md:w-5/12 text-right md:pr-8 opacity-50 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between relative">
+                        <div
+                            class="md:w-5/12 text-center md:text-right p-6 bg-white dark:bg-slate-700 rounded-xl shadow-md border-b-4 border-pink-500 hover:shadow-xl transition-shadow duration-300">
+                            <h4 class="text-xl font-bold text-pink-600 dark:text-pink-400">Bước 5</h4>
+                            <p class="font-semibold text-slate-800 dark:text-white text-lg">Nộp Hồ Sơ Xin Visa</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Hỗ trợ chuẩn bị và nộp hồ sơ xin
+                                visa du học, đảm bảo tỷ lệ đậu cao nhất.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-pink-500 rounded-full border-4 border-white dark:border-slate-800 z-10 flex items-center justify-center text-white font-bold my-4 md:my-0 shadow-lg">
+                            5</div>
+                        <div class="md:w-5/12 text-left md:pl-8 opacity-50 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="flex flex-col md:flex-row-reverse items-center justify-between relative">
+                        <div
+                            class="md:w-5/12 text-center md:text-left p-6 bg-white dark:bg-slate-700 rounded-xl shadow-md border-b-4 border-indigo-500 hover:shadow-xl transition-shadow duration-300">
+                            <h4 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Bước 6</h4>
+                            <p class="font-semibold text-slate-800 dark:text-white text-lg">Lên Đường Du Học</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Hỗ trợ hoàn tất thủ tục xuất
+                                cảnh, chuẩn bị hành lý và khởi hành đến Đài Loan.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-indigo-500 rounded-full border-4 border-white dark:border-slate-800 z-10 flex items-center justify-center text-white font-bold my-4 md:my-0 shadow-lg">
+                            6</div>
+                        <div class="md:w-5/12 text-right md:pr-8 opacity-50 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 7 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between relative">
+                        <div
+                            class="md:w-5/12 text-center md:text-right p-6 bg-white dark:bg-slate-700 rounded-xl shadow-md border-b-4 border-teal-500 hover:shadow-xl transition-shadow duration-300">
+                            <h4 class="text-xl font-bold text-teal-600 dark:text-teal-400">Bước 7</h4>
+                            <p class="font-semibold text-slate-800 dark:text-white text-lg">Hỗ Trợ Trong Quá Trình Du
+                                Học</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Đồng hành và hỗ trợ học sinh suốt
+                                quá trình học tập, sinh hoạt và hòa nhập tại Đài Loan.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 bg-teal-500 rounded-full border-4 border-white dark:border-slate-800 z-10 flex items-center justify-center text-white font-bold my-4 md:my-0 shadow-lg">
+                            7</div>
+                        <div class="md:w-5/12 text-left md:pl-8 opacity-50 hidden md:block"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-white dark:bg-background-dark overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 dark:text-white mb-12">
+                Một số hình ảnh của EIM tại Đài Loan
+            </h2>
+            <div class="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4">
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition"
+                        src="./z7021314590558_7832fca98333c4a0112fa2f6df1d2b65.jpg" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition"
+                        src="./z7021337969492_ece8d482c4824efb13a0049d4541fcbd.jpg" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition"
+                        src="./z7021338269059_d169f38b578e919ccea79a7d521bf8aa.jpg" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition"
+                        src="./z7021338274996_03d0cd8a33713797371148178d52b4ac.jpg" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition"
+                        src="./505516895_9223607091072805_4343659852017485038_n.jpg" />
+                </div>
+
+
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition" src="./IMG_4697-scaled.jpg" />
+                </div>
+
+
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition" src="./IMG_4336-scaled.jpeg" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition" src="./IMG_4356-scaled.jpeg" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="Đại học Dục Đạt - University partner"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition" src="./duc-dat-scaled.png" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="Đại học Kiến Quốc - University partner"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition"
+                        src="./dai-hoc-kien-quoc-scaled.jpeg" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="Đại học Triều Dương - University partner"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition"
+                        src="./trieu-duong-scaled.png" />
+                </div>
+                <div class="break-inside-avoid">
+                    <img alt="EIM students and partners"
+                        class="w-full rounded-2xl shadow-lg hover:opacity-90 transition" src="./eque-scaled.png" />
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-slate-50 dark:bg-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 dark:text-white mb-12">
+                Đội ngũ Founder và cố vấn giàu kinh nghiệm
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-white dark:bg-slate-700 rounded-2xl shadow-md">
+                    <div class="relative w-32 h-32 mx-auto mb-4">
+                        <img alt="Mr. Trần Tùng Anh"
+                            class="w-full h-full rounded-full object-cover border-4 border-primary"
+                            src="./tran-tung-anh.jpg" />
+                        <div
+                            class="absolute bottom-0 right-0 bg-primary text-white p-1 rounded-full border-2 border-white dark:border-slate-700">
+                            <span class="material-icons-round text-sm">star</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">Mr. Trần Tùng Anh</h3>
+                    <p class="text-primary font-medium mb-3">Founder EIM Organization</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed text-justify">Với tầm nhìn
+                        chiến lược trong
+                        lĩnh vực giáo dục và đào tạo dành cho tổ chức, Mr. Tùng Anh là người định hướng chiến lược phát
+                        triển toàn diện cho EIM. Ông tập trung xây dựng hệ sinh thái giáo dục hiện đại, kết nối toàn cầu
+                        – du học – hướng nghiệp, nhằm tạo ra cơ hội bền vững cho học viên và đối tác.</p>
+                </div>
+                <div
+                    class="text-center p-6 bg-white dark:bg-slate-700 rounded-2xl shadow-md transform md:-translate-y-4">
+                    <div class="relative w-32 h-32 mx-auto mb-4">
+                        <img alt="Ms. Bùi Khánh Linh"
+                            class="w-full h-full rounded-full object-cover border-4 border-blue-500"
+                            src="./bui-khanh-linh.jpg" />
+                        <div
+                            class="absolute bottom-0 right-0 bg-blue-500 text-white p-1 rounded-full border-2 border-white dark:border-slate-700">
+                            <span class="material-icons-round text-sm">verified_user</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">Ms. Bùi Khánh Linh</h3>
+                    <p class="text-blue-500 font-medium mb-3">Co-founder &amp; Deputy Director</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed text-justify">Phụ trách mảng du
+                        học, IELTS
+                        và hợp tác đối ngoại. Ms. Khánh Linh đóng vai trò quan trọng trong việc mở rộng mạng lưới đối
+                        tác chiến lược của EIM. Với kinh nghiệm sâu rộng trong giáo dục quốc tế, chị chính là người phát
+                        triển và sản phẩm đào tạo – du học chất lượng cao, mang lại giá trị thực cho học viên và đối
+                        tác.
+                    </p>
+                </div>
+                <div class="text-center p-6 bg-white dark:bg-slate-700 rounded-2xl shadow-md">
+                    <div class="relative w-32 h-32 mx-auto mb-4">
+                        <img alt="Ms. Nguyễn Thị Thúy An"
+                            class="w-full h-full rounded-full object-cover border-4 border-purple-500"
+                            src="./nguyen-thi-thuy-an.jpg" />
+                        <div
+                            class="absolute bottom-0 right-0 bg-purple-500 text-white p-1 rounded-full border-2 border-white dark:border-slate-700">
+                            <span class="material-icons-round text-sm">school</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">Ms. Nguyễn Thị Thúy An</h3>
+                    <p class="text-purple-500 font-medium mb-3">Co-founder &amp; Program Advisor</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed text-justify">Ms. Thúy An là
+                        cựu sinh viên
+                        ngành Tài chính – Ngân hàng tại Trường Đại học Khoa học Kỹ thuật Đức Đạt và từng có hơn 5 năm
+                        làm việc với vai trò Kiểm soát viên ở ngân hàng tại Đài Loan. Với chuyên môn nghiệp thực tế
+                        trong học tập và môi trường doanh nghiệp bản địa, chị mang lại góc nhìn chuyên sâu, thực tế và
+                        hiểu sắc khánh trình của du học sinh. Hiện chị đồng hành cùng EIM với vai trò Cố vấn Chương
+                        trình, hỗ trợ học sinh xây dựng lộ trình du học Đài Loan hiệu quả và phù hợp nhất.</p>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <a class="text-primary font-bold hover:underline inline-flex items-center gap-1" href="#contact">
+                    Nhận tư vấn từ chuyên gia <span class="material-icons-round">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-background-light dark:bg-background-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 dark:text-white mb-12">
+                Du học sinh nói gì về EIM
+            </h2>
+
+            <!-- Carousel Container -->
+            <div class="relative">
+                <!-- Testimonials Carousel -->
+                <div class="overflow-hidden">
+                    <div id="testimonial-track" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Testimonial 1 -->
+                        <div class="w-full md:w-1/2 flex-shrink-0 px-4">
+                            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm relative h-full">
+                                <span
+                                    class="absolute top-4 right-6 text-6xl text-slate-100 dark:text-slate-700 font-serif">"</span>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <img alt="Student testimonial portrait of Nguyễn Thùy Chi"
+                                        class="w-12 h-12 rounded-full object-cover" src="./nguyen-thuy-chi.jpg" />
+                                    <div>
+                                        <h4 class="font-bold text-slate-900 dark:text-white">Nguyễn Thùy Chi</h4>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">ĐH Quốc Gia Đài Loan</p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-300 italic relative z-10">"EIM đã giúp mình từ
+                                    con số 0 đến khi nhận được học bổng 100%. Các anh chị tư vấn cực kỳ nhiệt tình và
+                                    sát sao."</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="w-full md:w-1/2 flex-shrink-0 px-4">
+                            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm relative h-full">
+                                <span
+                                    class="absolute top-4 right-6 text-6xl text-slate-100 dark:text-slate-700 font-serif">"</span>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <img alt="Student testimonial portrait of Trần Minh Hoàng"
+                                        class="w-12 h-12 rounded-full object-cover"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYYzfUwEHw2fWJ7dt8Ca8ZsxCjGVMOyhcaVSsRE-JzBTVQ9X20s9roaJaMkUuejpoZ86q0Bh-BwKfpH30p1HiiXrVf0hgDlDnU_LITBIzZO4YEFlOKPjoYhbI2JBc3HOY4ehxFbN3zuqUOWSsJnj4PIVXiGStTnDYLijNGaMwaIU2xWrKByUtpQ9m5D6Y_Z_Ru8xrNBgY_tqNCrY_0Db48IjXuEOhkLmPpkiAwvjtLAmSm-T6r_XxcO4-c5wOmEAMx9hqqtutOeRSU" />
+                                    <div>
+                                        <h4 class="font-bold text-slate-900 dark:text-white">Trần Minh Hoàng</h4>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">ĐH Khoa học Kỹ thuật Đài
+                                            Bắc</p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-300 italic relative z-10">"Quy trình làm hồ sơ
+                                    nhanh gọn, mình không phải lo lắng nhiều về giấy tờ. Cảm ơn EIM rất nhiều!"</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="w-full md:w-1/2 flex-shrink-0 px-4">
+                            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm relative h-full">
+                                <span
+                                    class="absolute top-4 right-6 text-6xl text-slate-100 dark:text-slate-700 font-serif">"</span>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <img alt="Student testimonial portrait of Phạm Văn Đức"
+                                        class="w-12 h-12 rounded-full object-cover"
+                                        src="./Gemini_Generated_Image_4odd2x4odd2x4odd.png" />
+                                    <div>
+                                        <h4 class="font-bold text-slate-900 dark:text-white">Phạm Văn Đức</h4>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">ĐH Công nghệ Triều Dương
+                                        </p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-300 italic relative z-10">"Nhờ có EIM mà mình
+                                    tìm được ngành học phù hợp và nhận được học bổng 50%. Rất biết ơn đội ngũ tư vấn!"
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 4 -->
+                        <div class="w-full md:w-1/2 flex-shrink-0 px-4">
+                            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm relative h-full">
+                                <span
+                                    class="absolute top-4 right-6 text-6xl text-slate-100 dark:text-slate-700 font-serif">"</span>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <img alt="Student testimonial portrait of Lê Thị Mai"
+                                        class="w-12 h-12 rounded-full object-cover" src="./student-1.jpg" />
+                                    <div>
+                                        <h4 class="font-bold text-slate-900 dark:text-white">Lê Thị Mai</h4>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">ĐH Dục Đạt</p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-300 italic relative z-10">"Từ khâu tư vấn đến
+                                    khi sang Đài Loan, EIM luôn đồng hành và hỗ trợ mình mọi thứ. Cảm ơn team rất
+                                    nhiều!"</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 5 -->
+                        <div class="w-full md:w-1/2 flex-shrink-0 px-4">
+                            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm relative h-full">
+                                <span
+                                    class="absolute top-4 right-6 text-6xl text-slate-100 dark:text-slate-700 font-serif">"</span>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <img alt="Student testimonial portrait of Nguyễn Hoàng Nam"
+                                        class="w-12 h-12 rounded-full object-cover" src="./student-2.jpg" />
+                                    <div>
+                                        <h4 class="font-bold text-slate-900 dark:text-white">Nguyễn Hoàng Nam</h4>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">ĐH Khoa học Kỹ thuật Đức
+                                            Đạt</p>
+                                    </div>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-300 italic relative z-10">"Mình đã được tư vấn
+                                    chi tiết về ngành học và cuộc sống tại Đài Loan. Visa đậu ngay lần đầu, quá tuyệt
+                                    vời!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Arrows -->
+                <button id="prev-btn"
+                    class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 bg-white dark:bg-slate-700 p-3 rounded-full shadow-lg hover:bg-slate-100 dark:hover:bg-slate-600 transition z-10 hidden md:block">
+                    <span class="material-icons-round text-slate-700 dark:text-white">chevron_left</span>
+                </button>
+                <button id="next-btn"
+                    class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 bg-white dark:bg-slate-700 p-3 rounded-full shadow-lg hover:bg-slate-100 dark:hover:bg-slate-600 transition z-10 hidden md:block">
+                    <span class="material-icons-round text-slate-700 dark:text-white">chevron_right</span>
+                </button>
+
+                <!-- Dots Indicator -->
+                <div class="flex justify-center gap-2 mt-8">
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-primary transition" data-index="0"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600 transition"
+                        data-index="1"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600 transition"
+                        data-index="2"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600 transition"
+                        data-index="3"></button>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            // Testimonial Carousel
+            const track = document.getElementById('testimonial-track');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const dots = document.querySelectorAll('.testimonial-dot');
+
+            let currentIndex = 0;
+            const totalSlides = 4; // 5 testimonials, showing 2 at a time = 4 positions
+
+            function updateCarousel() {
+                const isMobile = window.innerWidth < 768;
+                const slideWidth = isMobile ? 100 : 50; // 100% for mobile, 50% for desktop
+                track.style.transform = `translateX(-${currentIndex * slideWidth}%)`;
+
+                // Update dots
+                dots.forEach((dot, index) => {
+                    if (index === currentIndex) {
+                        dot.classList.remove('bg-slate-300', 'dark:bg-slate-600');
+                        dot.classList.add('bg-primary');
+                    } else {
+                        dot.classList.remove('bg-primary');
+                        dot.classList.add('bg-slate-300', 'dark:bg-slate-600');
+                    }
+                });
+            }
+
+            nextBtn.addEventListener('click', () => {
+                currentIndex = (currentIndex + 1) % totalSlides;
+                updateCarousel();
+            });
+
+            prevBtn.addEventListener('click', () => {
+                currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+                updateCarousel();
+            });
+
+            dots.forEach(dot => {
+                dot.addEventListener('click', () => {
+                    currentIndex = parseInt(dot.dataset.index);
+                    updateCarousel();
+                });
+            });
+
+            // Auto-play (optional)
+            setInterval(() => {
+                currentIndex = (currentIndex + 1) % totalSlides;
+                updateCarousel();
+            }, 5000);
+
+            // Update on window resize
+            window.addEventListener('resize', updateCarousel);
+        </script>
+    </section>
+    <section class="py-20 bg-slate-50 dark:bg-slate-800" id="universities">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 dark:text-white mb-12">
+                CÁC TRƯỜNG ĐẠI HỌC TIÊU BIỂU
+            </h2>
+
+            <!-- Slider Container -->
+            <div class="relative">
+                <!-- Slider Wrapper -->
+                <div class="overflow-hidden">
+                    <div id="university-slider" class="flex transition-transform duration-500 ease-in-out">
+
+                        <!-- Slide 1: Đại học Dục Đạt -->
+                        <div class="w-full flex-shrink-0">
+                            <div
+                                class="bg-white dark:bg-slate-700 rounded-3xl shadow-xl overflow-hidden border border-slate-100 dark:border-slate-600">
+                                <div class="grid grid-cols-1 lg:grid-cols-2">
+                                    <div class="p-8 lg:p-12 space-y-6">
+
+                                        <h3 class="text-3xl font-bold text-slate-900 dark:text-white">Đại học Dục Đạt
+                                        </h3>
+                                        <div
+                                            class="prose dark:prose-invert max-w-none text-slate-600 dark:text-slate-300">
+                                            <p class="leading-relaxed">
+                                                Đại học Dục Đạt tự hào là cái nôi đào tạo những thế hệ sinh viên ưu tú,
+                                                có phẩm chất và năng lực toàn diện.
+                                            </p>
+                                            <p class="leading-relaxed mt-4">
+                                                Với triết lý giáo dục lấy con người làm trung tâm, nhà trường không chỉ
+                                                chú trọng trang bị kiến thức chuyên môn vững vàng mà còn đặc biệt rèn
+                                                luyện kỹ năng mềm, tư duy phản biện và đạo đức nghề nghiệp. Môi trường
+                                                học tập năng động, hệ thống cơ sở vật chất hiện đại cùng đội ngũ giảng
+                                                viên tâm huyết, giàu kinh nghiệm là nền tảng vững chắc giúp sinh viên
+                                                Dục Đạt tỏa sáng, thích ứng nhanh và dẫn đầu trong mọi lĩnh vực nghề
+                                                nghiệp sau khi tốt nghiệp.
+                                            </p>
+                                        </div>
+                                        <div class="pt-6">
+                                            <img src="./Background-1-scaled.png" alt="Khuôn viên Đại học Dục Đạt"
+                                                class="rounded-2xl shadow-md w-full object-cover h-64 hover:scale-[1.02] transition duration-500">
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="bg-slate-50 dark:bg-slate-800/50 p-8 lg:p-12 border-t lg:border-t-0 lg:border-l border-slate-100 dark:border-slate-600">
+                                        <h4
+                                            class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+                                            <span class="material-icons-round text-primary">school</span>
+                                            Các Ngành Đào Tạo Nổi Bật
+                                        </h4>
+                                        <div class="space-y-4">
+                                            <div
+                                                class="bg-white dark:bg-slate-700 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition flex items-start gap-3">
+                                                <span class="material-icons-round text-blue-500 mt-1">computer</span>
+                                                <div>
+                                                    <h5 class="font-bold text-slate-900 dark:text-white">Quản lý thông
+                                                        tin</h5>
+                                                    <p class="text-sm text-slate-500 dark:text-slate-400">Department of
+                                                        Information Management</p>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-white dark:bg-slate-700 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition flex items-start gap-3">
+                                                <span
+                                                    class="material-icons-round text-green-500 mt-1">travel_explore</span>
+                                                <div>
+                                                    <h5 class="font-bold text-slate-900 dark:text-white">Quản lý Du lịch
+                                                        và Giải trí</h5>
+                                                    <p class="text-sm text-slate-500 dark:text-slate-400">Department of
+                                                        Tourism and Leisure Management</p>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-white dark:bg-slate-700 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition flex items-start gap-3">
+                                                <span class="material-icons-round text-pink-500 mt-1">child_care</span>
+                                                <div>
+                                                    <h5 class="font-bold text-slate-900 dark:text-white">Chăm sóc & Giáo
+                                                        dục Trẻ em</h5>
+                                                    <p class="text-sm text-slate-500 dark:text-slate-400">Department of
+                                                        Child Care & Education</p>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-white dark:bg-slate-700 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition flex items-start gap-3">
+                                                <span
+                                                    class="material-icons-round text-orange-500 mt-1">people_alt</span>
+                                                <div>
+                                                    <h5 class="font-bold text-slate-900 dark:text-white">Công tác Xã hội
+                                                    </h5>
+                                                    <p class="text-sm text-slate-500 dark:text-slate-400">Department of
+                                                        Social Work</p>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-white dark:bg-slate-700 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition flex items-start gap-3">
+                                                <span class="material-icons-round text-purple-500 mt-1">hotel</span>
+                                                <div>
+                                                    <h5 class="font-bold text-slate-900 dark:text-white">Quản lý khách
+                                                        sạn</h5>
+                                                    <p class="text-sm text-slate-500 dark:text-slate-400">Department of
+                                                        Hospitality Management</p>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-white dark:bg-slate-700 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition flex items-start gap-3">
+                                                <span class="material-icons-round text-red-500 mt-1">style</span>
+                                                <div>
+                                                    <h5 class="font-bold text-slate-900 dark:text-white">Thiết kế và tạo
+                                                        mẫu thời trang</h5>
+                                                    <p class="text-sm text-slate-500 dark:text-slate-400">Department of
+                                                        Fashion Styling & Design</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Đại học Công nghệ Triều Dương -->
+                        <div class="w-full flex-shrink-0">
+                            <div
+                                class="bg-white dark:bg-slate-700 rounded-3xl shadow-xl overflow-hidden border border-slate-100 dark:border-slate-600">
+                                <div class="grid grid-cols-1 lg:grid-cols-2">
+                                    <div class="p-8 lg:p-12 space-y-6">
+
+                                        <h3 class="text-3xl font-bold text-slate-900 dark:text-white">Đại học Công nghệ
+                                            Triều Dương</h3>
+                                        <div
+                                            class="prose dark:prose-invert max-w-none text-slate-600 dark:text-slate-300">
+                                            <p class="leading-relaxed">
+                                                Đại học Công nghệ Triều Dương định vị là trung tâm đào tạo, nghiên cứu
+                                                và chuyển giao công nghệ hàng đầu.
+                                            </p>
+                                            <p class="leading-relaxed mt-4">
+                                                Trường tập trung phát triển các ngành mũi nhọn như Trí tuệ Nhân tạo
+                                                (AI), Kỹ thuật phần mềm, An ninh mạng, Tự động hóa và Công nghệ sinh
+                                                học. Ưu thế nổi bật của Triều Dương nằm ở hệ thống phòng thí nghiệm đạt
+                                                chuẩn quốc tế, mối quan hệ hợp tác sâu rộng với các tập đoàn công nghệ
+                                                lớn và chương trình đào tạo được cập nhật liên tục theo xu hướng của
+                                                Cuộc cách mạng Công nghiệp 4.0. Đây chính là lò đào tạo ra những kỹ sư,
+                                                nhà nghiên cứu sáng tạo, sẵn sàng kiến tạo tương lai.
+                                            </p>
+                                        </div>
+                                        <div class="pt-6">
+                                            <img src="./trieu-duong-scaled.png" alt="Khuôn viên Đại học Triều Dương"
+                                                class="rounded-2xl shadow-md w-full object-cover h-64 hover:scale-[1.02] transition duration-500">
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="bg-slate-50 dark:bg-slate-800/50 p-8 lg:p-12 border-t lg:border-t-0 lg:border-l border-slate-100 dark:border-slate-600 overflow-y-auto max-h-[800px]">
+                                        <h4
+                                            class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+                                            <span class="material-icons-round text-primary">school</span>
+                                            Các Khoa & Ngành Đào Tạo
+                                        </h4>
+                                        <div class="space-y-6">
+                                            <!-- Khoa Quản trị -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-blue-500 text-xl">business_center</span>
+                                                    Khoa Quản trị
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Kinh doanh</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Business
+                                                            Administration</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Tài chính</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Finance
+                                                        </p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Bảo hiểm</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Insurance
+                                                        </p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Kế toán</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Accounting
+                                                        </p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Dịch vụ Giải trí</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Leisure
+                                                            Service Management</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Hậu cần & Marketing</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Marketing
+                                                            & Logistics Management</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Công nghiệp Hoàng kim</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Golden-Ager Industry Management</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Khoa học & Kỹ thuật -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-green-500 text-xl">engineering</span>
+                                                    Khoa Khoa học & Kỹ thuật
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Kỹ thuật Xây dựng & Dân dụng</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Civil &
+                                                            Construction Engineering</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Kỹ thuật & Quản lý Công nghiệp</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Industrial
+                                                            Engineering & Management</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Ứng dụng Hóa học</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Applied
+                                                            Chemistry</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Kỹ thuật & Quản lý Môi trường</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Environmental Engineering & Management</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Thiết kế -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-pink-500 text-xl">palette</span>
+                                                    Khoa Thiết kế
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Kiến trúc</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Architecture</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Thiết kế Công nghiệp</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Industrial
+                                                            Design</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Thiết kế Hình ảnh Truyền thông</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Visual
+                                                            Communication Design</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Thiết kế Cảnh quan & Đô thị</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Landscape
+                                                            & Urban Design</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Khoa học Xã hội & Nhân văn -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-orange-500 text-xl">groups</span>
+                                                    Khoa Khoa học Xã hội & Nhân văn
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Nghệ thuật Giao tiếp</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Communication Arts</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Ngôn ngữ Anh Ứng dụng</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Applied
+                                                            English</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Giáo dục & Phát triển Mầm non</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Early
+                                                            Childhood Development & Education</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Công tác Xã hội</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Social
+                                                            Work</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Thông tin -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-purple-500 text-xl">computer</span>
+                                                    Khoa Thông tin
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Thông tin</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Information Management</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Khoa học Máy tính & Kỹ thuật Thông tin</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Computer
+                                                            Science & Information Engineering</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Kỹ thuật Thông tin & Truyền thông</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Information & Communication Engineering</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Hàng không -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-red-500 text-xl">flight</span>
+                                                    Khoa Hàng không
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Kỹ thuật Hàng không</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Aeronautical Engineering</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Công nghệ Hàng không</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Aviation
+                                                            Technology</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Slide 3: Đại học Công nghệ Kiến Quốc -->
+                        <div class="w-full flex-shrink-0">
+                            <div
+                                class="bg-white dark:bg-slate-700 rounded-3xl shadow-xl overflow-hidden border border-slate-100 dark:border-slate-600">
+                                <div class="grid grid-cols-1 lg:grid-cols-2">
+                                    <div class="p-8 lg:p-12 space-y-6">
+
+                                        <h3 class="text-3xl font-bold text-slate-900 dark:text-white">Đại học Công nghệ
+                                            Kiến Quốc</h3>
+                                        <div
+                                            class="prose dark:prose-invert max-w-none text-slate-600 dark:text-slate-300">
+                                            <p class="leading-relaxed">
+                                                Đại học Công nghệ Kiến Quốc được biết đến với mô hình đào tạo gắn kết
+                                                chặt chẽ giữa lý thuyết và thực tiễn, hướng đến mục tiêu khởi nghiệp và
+                                                đổi mới sáng tạo.
+                                            </p>
+                                            <p class="leading-relaxed mt-4">
+                                                Thế mạnh của trường là các chương trình thực tập tại doanh nghiệp từ rất
+                                                sớm, dự án Capstone xuyên suốt, và hệ sinh thái khởi nghiệp được đầu tư
+                                                bài bản với vườn ươm doanh nghiệp và quỹ hỗ trợ startup. Sinh viên Kiến
+                                                Quốc không chỉ là những cử nhân, kỹ sư giỏi mà còn được trang bị tinh
+                                                thần doanh nhân, tư duy giải quyết vấn đề thực tế và khả năng sẵn sàng
+                                                lập nghiệp ngay khi còn trên ghế nhà trường.
+                                            </p>
+                                        </div>
+                                        <div class="pt-6">
+                                            <img src="./IMG_4340-scaled.jpeg" alt="Khuôn viên Đại học Kiến Quốc"
+                                                class="rounded-2xl shadow-md w-full object-cover h-64 hover:scale-[1.02] transition duration-500">
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="bg-slate-50 dark:bg-slate-800/50 p-8 lg:p-12 border-t lg:border-t-0 lg:border-l border-slate-100 dark:border-slate-600 overflow-y-auto max-h-[800px]">
+                                        <h4
+                                            class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+                                            <span class="material-icons-round text-primary">school</span>
+                                            Các Khoa & Ngành Đào Tạo
+                                        </h4>
+                                        <div class="space-y-6">
+                                            <!-- Khoa Kỹ thuật -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-blue-500 text-xl">precision_manufacturing</span>
+                                                    Khoa Kỹ thuật
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Cơ khí chế tạo, Cơ khí</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Mechanical
+                                                            Engineering</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Điện - Điện tử - Tự động hóa</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Electrical
+                                                            Engineering, Electronics, Automation</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Công nghệ Thông tin</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Information Technology</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Dự báo và Khắc phục Thảm họa</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Civil
+                                                            Engineering & Disaster Prevention</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Công nghệ Sinh học</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Biotechnology</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Công nghệ Y sinh</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Biomedical
+                                                            Engineering</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Quản trị -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-green-500 text-xl">business_center</span>
+                                                    Khoa Quản trị
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Kinh doanh</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Business
+                                                            Administration</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Marketing</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Marketing
+                                                        </p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Dịch vụ</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Service
+                                                            Management</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Công nghiệp</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Industrial
+                                                            Management</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản trị Khu công nghiệp</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Industrial
+                                                            Park Management</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Quản lý Thông tin</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                                                            Information Management</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Thiết kế -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-pink-500 text-xl">brush</span>
+                                                    Khoa Thiết kế
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Thiết kế Đồ họa</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Graphic
+                                                            Design</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Lập trình Game</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Game
+                                                            Programming</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Thiết kế Truyền thông Số</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Digital
+                                                            Communication Design</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Thiết kế Thương mại</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Commercial
+                                                            Design</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Thiết kế Sản phẩm</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Product
+                                                            Design</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Khoa Đời sống & Sức khỏe -->
+                                            <div>
+                                                <h5
+                                                    class="font-bold text-lg text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                                                    <span
+                                                        class="material-icons-round text-orange-500 text-xl">spa</span>
+                                                    Khoa Đời sống & Sức khỏe
+                                                </h5>
+                                                <div class="space-y-2 ml-7">
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Du lịch & Khách sạn</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Tourism &
+                                                            Hospitality</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Công nghệ Làm đẹp</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Beauty
+                                                            Technology</p>
+                                                    </div>
+                                                    <div
+                                                        class="bg-white dark:bg-slate-700 p-3 rounded-lg shadow-sm border border-slate-100 dark:border-slate-600 hover:shadow-md transition">
+                                                        <p class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                            Ngoại ngữ Ứng dụng</p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400">Applied
+                                                            Languages</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Navigation Arrows -->
+                <button id="prev-slide"
+                    class="absolute left-4 lg:-left-16 top-1/2 -translate-y-1/2 bg-white dark:bg-slate-700 text-slate-900 dark:text-white w-12 h-12 flex items-center justify-center rounded-full shadow-lg hover:bg-slate-100 dark:hover:bg-slate-600 transition z-10 hidden">
+                    <span class="material-icons-round">chevron_left</span>
+                </button>
+                <button id="next-slide"
+                    class="absolute right-4 lg:-right-16 top-1/2 -translate-y-1/2 bg-white dark:bg-slate-700 text-slate-900 dark:text-white w-12 h-12 flex items-center justify-center rounded-full shadow-lg hover:bg-slate-100 dark:hover:bg-slate-600 transition z-10 hidden">
+                    <span class="material-icons-round">chevron_right</span>
+                </button>
+
+                <!-- Slide Indicators -->
+                <div id="slide-indicators" class="flex justify-center gap-2 mt-8 hidden">
+                    <!-- Dots will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider JavaScript -->
+        <script>
+            (function () {
+                const slider = document.getElementById('university-slider');
+                const prevBtn = document.getElementById('prev-slide');
+                const nextBtn = document.getElementById('next-slide');
+                const indicatorsContainer = document.getElementById('slide-indicators');
+
+                let currentSlide = 0;
+                const slides = slider.children;
+                const totalSlides = slides.length;
+
+                // Show navigation only if there are multiple slides
+                if (totalSlides > 1) {
+                    prevBtn.classList.remove('hidden');
+                    nextBtn.classList.remove('hidden');
+                    indicatorsContainer.classList.remove('hidden');
+
+                    // Create indicators
+                    for (let i = 0; i < totalSlides; i++) {
+                        const dot = document.createElement('button');
+                        dot.className = 'w-3 h-3 rounded-full transition-all duration-300';
+                        dot.onclick = () => goToSlide(i);
+                        indicatorsContainer.appendChild(dot);
+                    }
+                }
+
+                function updateSlider() {
+                    slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+                    // Update indicators
+                    const dots = indicatorsContainer.children;
+                    for (let i = 0; i < dots.length; i++) {
+                        if (i === currentSlide) {
+                            dots[i].className = 'w-8 h-3 rounded-full bg-primary transition-all duration-300';
+                        } else {
+                            dots[i].className = 'w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600 transition-all duration-300';
+                        }
+                    }
+
+                    // Scroll to section top on mobile when slide changes
+                    if (window.innerWidth < 768) {
+                        const section = document.getElementById('universities');
+                        if (section) {
+                            section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }
+                    }
+                }
+
+                function goToSlide(index) {
+                    currentSlide = index;
+                    updateSlider();
+                }
+
+                function nextSlide() {
+                    currentSlide = (currentSlide + 1) % totalSlides;
+                    updateSlider();
+                }
+
+                function prevSlide() {
+                    currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                    updateSlider();
+                }
+
+                nextBtn.addEventListener('click', nextSlide);
+                prevBtn.addEventListener('click', prevSlide);
+
+                // Auto-play (optional)
+                // setInterval(nextSlide, 5000);
+
+                // Initialize
+                updateSlider();
+            })();
+        </script>
+        <section class="py-20 bg-white dark:bg-slate-900" id="contact">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div
+                    class="bg-gradient-to-br from-blue-50 to-purple-50 dark:from-slate-800 dark:to-slate-800 rounded-3xl p-8 md:p-12 shadow-2xl border border-white dark:border-slate-700">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-2">ĐĂNG KÝ NHẬN TƯ VẤN</h2>
+                        <p class="text-slate-600 dark:text-slate-400">Để lại thông tin, EIM sẽ liên hệ bạn trong 24h!
+                        </p>
+                    </div>
+                    <form data-vibe="form" data-form-title="Đăng Ký Tư Vấn" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2.5">Họ và
+                                    tên</label>
+                                <input type="text" name="name"
+                                    class="w-full rounded-xl border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:border-primary focus:ring-primary px-4 py-3"
+                                    placeholder="Nguyễn Văn A" required />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2.5">Số
+                                    điện thoại</label>
+                                <input type="tel" name="phone"
+                                    class="w-full rounded-xl border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:border-primary focus:ring-primary px-4 py-3"
+                                    placeholder="09xxxxxxxxx" required />
+                            </div>
+                        </div>
+                        <div>
+                            <label
+                                class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2.5">Email</label>
+                            <input type="email" name="email"
+                                class="w-full rounded-xl border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:border-primary focus:ring-primary px-4 py-3"
+                                placeholder="email@example.com" required />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2.5">Nội dung
+                                cần tư vấn</label>
+                            <textarea name="message"
+                                class="w-full rounded-xl border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:border-primary focus:ring-primary px-4 py-3"
+                                placeholder="Em quan tâm đến học bổng..." rows="4"></textarea>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg hover:opacity-90 transition transform hover:-translate-y-1 mt-5"
+                            type="submit">
+                            GỬI ĐĂNG KÝ NGAY
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <footer class="bg-white dark:bg-slate-950 py-12 border-t border-slate-200 dark:border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-8">
+                    <!-- Left Column: Info -->
+                    <div class="space-y-4 text-center md:text-left">
+                        <img src="./logo-eim.png" alt="EIM Organization"
+                            class="h-20 w-auto object-contain mx-auto md:mx-0" />
+                        <h3 class="text-xl font-bold text-blue-800 dark:text-blue-400 uppercase tracking-wide">
+                            Tổ chức giáo dục EIM
+                        </h3>
+                        <div class="text-slate-600 dark:text-slate-300 space-y-2 font-medium">
+                            <p class="flex items-center justify-center md:justify-start gap-2">
+                                <span class="material-icons-round text-primary text-sm">phone</span>
+                                Hotline: <span class="text-slate-900 dark:text-white font-bold">093 66 99 458</span>
+                            </p>
+                            <p class="flex items-center justify-center md:justify-start gap-2">
+                                <span class="material-icons-round text-primary text-sm">location_on</span>
+                                Địa chỉ: số 7/10B Lê Hồng Phong, Hải An, Hải Phòng
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Social & QR -->
+                    <div class="flex flex-col items-center md:items-end gap-6">
+                        <div class="flex gap-4">
+                            <!-- Zalo -->
+                            <a href="https://zalo.me/3337442521226549547"
+                                class="hover:opacity-80 transition hover:-translate-y-1">
+                                <img src="./zalo-logo.png" alt="Zalo" class="w-12 h-12 object-contain" />
+                            </a>
+                            <!-- Messenger -->
+                            <a href="http://m.me/duhocdailoanEIM"
+                                class="hover:opacity-80 transition hover:-translate-y-1">
+                                <img src="./messenger-logo.png" alt="Messenger" class="w-12 h-12 object-contain" />
+                            </a>
+                            <!-- Facebook -->
+                            <a href="https://www.facebook.com/duhocdailoanEIM"
+                                class="hover:opacity-80 transition hover:-translate-y-1">
+                                <img src="https://img.freepik.com/vector-cao-cap/bieu-tuong-ung-dung-facebook-logo-mang-xa-hoi-vector-meta_277909-402.jpg?semt=ais_hybrid&w=740&q=80"
+                                    alt="Facebook" class="w-12 h-12 object-contain" />
+                            </a>
+                        </div>
+                        <div class="bg-white p-2 rounded-xl shadow-md border border-slate-100">
+                            <img src="./zalo-qr.png" alt="Zalo QR Code" class="w-32 h-32 object-contain" />
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="pt-8 border-t border-slate-100 dark:border-slate-800 text-center text-slate-500 dark:text-slate-400 text-sm">
+                    <p>© 2024 EIM Education. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>

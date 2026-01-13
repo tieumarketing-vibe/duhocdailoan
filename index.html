@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Du Học Đài Loan - EIM</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FF4F4F",
+                        "background-light": "#F8FAFC",
+                        "background-dark": "#0F172A",
+                        "secondary-light": "#EFF6FF",
+                        "secondary-dark": "#1E293B",
+                    },
+                    fontFamily: {
+                        display: ["Quicksand", "sans-serif"],
+                        body: ["Quicksand", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                        'xl': '1.5rem',
+                        '2xl': '2rem',
+                    },
+                },
+            },
+        };
+    </script>
+
+    <!-- Global Styles -->
+    <style>
+        .dotted-path {
+            background-image: linear-gradient(to right, #94a3b8 33%, rgba(255, 255, 255, 0) 0%);
+            background-position: bottom;
+            background-size: 15px 2px;
+            background-repeat: repeat-x;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fade-in 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-700 dark:text-slate-300 transition-colors duration-300">
+
+    <!-- Header Section -->
+    <div id="header-section"></div>
+
+    <!-- Hero Section -->
+    <div id="hero-section"></div>
+
+    <!-- Stats Section -->
+    <div id="stats-section"></div>
+
+    <!-- Why Taiwan Section -->
+    <div id="why-taiwan-section"></div>
+
+    <!-- Programs Section -->
+    <div id="programs-section"></div>
+
+    <!-- Roadmap Section -->
+    <div id="roadmap-section"></div>
+
+    <!-- Gallery Section -->
+    <div id="gallery-section"></div>
+
+    <!-- Team Section -->
+    <div id="team-section"></div>
+
+    <!-- Testimonials Section -->
+    <div id="testimonials-section"></div>
+
+    <!-- Contact Section -->
+    <div id="contact-section"></div>
+
+    <!-- Footer Section -->
+    <div id="footer-section"></div>
+
+    <!-- Load Sections Script -->
+    <script>
+        // Function to load HTML sections
+        async function loadSection(sectionId, filename) {
+            try {
+                const response = await fetch(`sections/${filename}`);
+                const html = await response.text();
+                document.getElementById(sectionId).innerHTML = html;
+
+                // Execute scripts in the loaded HTML
+                const scripts = document.getElementById(sectionId).querySelectorAll('script');
+                scripts.forEach(script => {
+                    const newScript = document.createElement('script');
+                    newScript.textContent = script.textContent;
+                    document.body.appendChild(newScript);
+                });
+            } catch (error) {
+                console.error(`Error loading ${filename}:`, error);
+            }
+        }
+
+        // Load all sections
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadSection('header-section', 'header.html');
+            await loadSection('hero-section', 'hero.html');
+            await loadSection('stats-section', 'stats.html');
+            await loadSection('why-taiwan-section', 'why-taiwan.html');
+            await loadSection('programs-section', 'programs.html');
+            await loadSection('roadmap-section', 'roadmap.html');
+            await loadSection('gallery-section', 'gallery.html');
+            await loadSection('team-section', 'team.html');
+            await loadSection('testimonials-section', 'testimonials.html');
+            await loadSection('contact-section', 'contact.html');
+            await loadSection('footer-section', 'footer.html');
+        });
+    </script>
+</body>
+
+</html>
